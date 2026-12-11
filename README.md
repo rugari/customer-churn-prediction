@@ -47,5 +47,5 @@ data/          train.csv, test.csv
 notebooks/     EDA + modeling notebook
 src/           load, clean, features, models, metrics/plots
 main.py        validate or write submissions
-outputs/       generated submission CSVs (gitignored)
+outputs/       generated submission CSVs
 ```
