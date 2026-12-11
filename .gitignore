@@ -1,0 +1,19 @@
+# venv
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# notebooks
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# run outputs
+outputs/
+submission*.csv
